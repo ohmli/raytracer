@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPU Ray Tracer</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="panel">
+  <h1>GPU Ray Tracer</h1>
+  <label>Scene <select id="scene"></select></label>
+  <label>Max bounces <input id="bounces" type="range" min="1" max="12" value="6"><output></output></label>
+  <label>Resolution <input id="scale" type="range" min="0.25" max="1" step="0.25" value="0.75"><output></output></label>
+  <label>Lens blur <input id="aperture" type="range" min="0" max="0.3" step="0.01" value="0"><output></output></label>
+  <label>Exposure <input id="exposure" type="range" min="0.25" max="3" step="0.05" value="1"><output></output></label>
+  <button id="save">Save PNG</button>
+  <div id="stats"></div>
+  <small>Drag to orbit, scroll or pinch to zoom</small>
+</div>
+<script src="src/shaders.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
